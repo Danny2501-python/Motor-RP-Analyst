@@ -1,10 +1,10 @@
 # Motor Insurance Pricing Analysis
 
 <picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/motor-wheel-motion.webp">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/motor-car-driving.webp">
   <img src="assets/project-cover.webp" alt="3D car beside insurance analytics charts">
 </picture>
-[View the animated wheels](assets/motor-wheel-motion.webp?raw=true)
+[Watch the car drive](assets/motor-car-driving.webp?raw=true)
 
 An interview case study that explores motor insurance data, investigates changes in an underwriting ratio over time and discusses pricing implications.
 
