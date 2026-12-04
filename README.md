@@ -1,6 +1,9 @@
 # Motor Insurance Pricing Analysis
 
-![3D car beside insurance analytics charts](assets/project-cover.webp)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/project-cover-motion.webp">
+  <img src="assets/project-cover.webp" alt="3D car beside insurance analytics charts">
+</picture>
 
 An interview case study that explores motor insurance data, investigates changes in an underwriting ratio over time and discusses pricing implications.
 
